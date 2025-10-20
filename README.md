@@ -63,7 +63,7 @@
 <body>
 
   <header>
-    <h1>Berita Teknologi: Daolian Agis Hamidi Membuat Terobosan di Matematika Murni</h1>
+    <h1>Berita Teknologi: Daolian Agis Hamidi Membuat Terobosan Teknologi Web di Matematika Murni</h1>
   </header>
 
   <div class="container">
